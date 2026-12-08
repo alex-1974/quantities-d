@@ -1,0 +1,9 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["/home/alexander/.local/bin/dub-dlang-baseline", "run", "--root=tests/consumer", "--compiler=/home/alexander/.cache/quantities-controlled-20261208/dmd-2.113.0/compiler-bin/dmd", "--force"]
+    Starting Performing "debug" build using /home/alexander/.cache/quantities-controlled-20261208/dmd-2.113.0/compiler-bin/dmd for x86_64.
+    Building quantities-d ~master: building configuration [library]
+    Building quantities-consumer ~master: building configuration [application]
+     Linking quantities-consumer
+     Running tests/consumer/quantities-consumer 
+
+exit_code: 0

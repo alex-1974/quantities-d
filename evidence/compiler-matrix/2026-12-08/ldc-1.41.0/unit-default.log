@@ -1,0 +1,32 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["/home/alexander/.local/bin/dub-dlang-baseline", "test", "--compiler=/home/alexander/.cache/quantities-controlled-20261208/ldc-1.41.0/compiler-bin/ldc2", "--force", "--verbose"]
+Note: Failed to determine version of package quantities-d at .. Assuming ~master.
+             Generating test runner configuration 'quantities-d-test-library' for 'library' (library).
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/area.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic_rep.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic_traits.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/binary32_scale.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/binary64_scale.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/conversion.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/dimension.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/exact_conversion.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/floating_exact.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/length.d
+Excluding package.d file from test due to https://issues.dlang.org/show_bug.cgi?id=11847
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/quantity.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/ratio.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/real_scale.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/traits.d
+Get module name from path: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/unit.d
+Configuring dependent quantities-d, deps:
+    Starting Performing "unittest" build using /home/alexander/.cache/quantities-controlled-20261208/ldc-1.41.0/compiler-bin/ldc2 for x86_64.
+    Building quantities-d ~master: building configuration [quantities-d-test-library]
+/home/alexander/.cache/quantities-controlled-20261208/ldc-1.41.0/compiler-bin/ldc2 -d-debug -g -unittest -w -d-version=Have_quantities_d -Isource/ -I../../../.dub/cache/quantities-d/~master/code/quantities-d-test-library-unittest-Ep4EA2rU89jwq8YO75w9-Q ../../../.dub/cache/quantities-d/~master/code/quantities-d-test-library-unittest-Ep4EA2rU89jwq8YO75w9-Q/dub_test_root.d source/quantities/area.d source/quantities/arithmetic.d source/quantities/arithmetic_rep.d source/quantities/arithmetic_traits.d source/quantities/binary32_scale.d source/quantities/binary64_scale.d source/quantities/conversion.d source/quantities/dimension.d source/quantities/exact_conversion.d source/quantities/floating_exact.d source/quantities/length.d source/quantities/package.d source/quantities/quantity.d source/quantities/ratio.d source/quantities/real_scale.d source/quantities/traits.d source/quantities/unit.d -c -of/home/alexander/.dub/cache/quantities-d/~master/build/quantities-d-test-library-unittest-90hfsayTF0hjrxAxtb2ROA/quantities-d-test-library.o -vcolumns
+     Linking quantities-d-test-library
+/home/alexander/.cache/quantities-controlled-20261208/ldc-1.41.0/compiler-bin/ldc2 -of/home/alexander/.dub/cache/quantities-d/~master/build/quantities-d-test-library-unittest-90hfsayTF0hjrxAxtb2ROA/quantities-d-test-library /home/alexander/.dub/cache/quantities-d/~master/build/quantities-d-test-library-unittest-90hfsayTF0hjrxAxtb2ROA/quantities-d-test-library.o -L--no-as-needed -g
+Copying target from /home/alexander/.dub/cache/quantities-d/~master/build/quantities-d-test-library-unittest-90hfsayTF0hjrxAxtb2ROA/quantities-d-test-library to /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+     Running quantities-d-test-library 
+13 modules passed unittests
+
+exit_code: 0

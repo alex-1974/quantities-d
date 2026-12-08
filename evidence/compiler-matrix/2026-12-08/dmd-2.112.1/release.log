@@ -1,0 +1,6 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["/home/alexander/.local/bin/dub-dlang-baseline", "build", "--compiler=/home/alexander/.cache/quantities-controlled-20261208/dmd-2.112.1/compiler-bin/dmd", "--build=release", "--force"]
+    Starting Performing "release" build using /home/alexander/.cache/quantities-controlled-20261208/dmd-2.112.1/compiler-bin/dmd for x86_64.
+    Building quantities-d ~master: building configuration [library]
+
+exit_code: 0

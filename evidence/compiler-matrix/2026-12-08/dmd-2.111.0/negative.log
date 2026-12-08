@@ -1,0 +1,74 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["bash", "tests/negative/run.sh", "/home/alexander/.cache/quantities-controlled-20261208/dmd-2.111.0/compiler-bin/dmd"]
+PASS: dmd rejected WrongDimension with boundary diagnostic
+PASS: dmd rejected BrokenSpecCase with boundary diagnostic
+PASS: dmd rejected BrokenUnitCase with boundary diagnostic
+PASS: dmd rejected NonCanonicalConstruction with boundary diagnostic
+PASS: dmd rejected NonCanonicalExtraction with boundary diagnostic
+PASS: dmd rejected CheckedWrongDimension with boundary diagnostic
+PASS: dmd rejected CheckedBrokenSpec with boundary diagnostic
+PASS: dmd rejected CheckedBrokenUnit with boundary diagnostic
+PASS: dmd rejected CheckedExtractionWrongDimension with boundary diagnostic
+PASS: dmd rejected M2NonCanonicalKilometreConstruction with boundary diagnostic
+PASS: dmd rejected M2NonCanonicalInternationalFootExtraction with boundary diagnostic
+PASS: dmd rejected M2WrongDimensionConstruction with boundary diagnostic
+PASS: dmd rejected M3NonAdditiveSameSpecAddition
+PASS: dmd rejected M3CrossSpecAddition
+PASS: dmd rejected M3ClassOAddition
+PASS: dmd rejected M3CheckedAddMixed64ClassOM
+PASS: dmd rejected M3CheckedAddInvalidSemantics
+PASS: dmd rejected M3CheckedSubMixed64ClassOM
+PASS: dmd rejected M3CheckedSubInvalidSemantics
+PASS: dmd rejected M3RawIntegralDivision
+PASS: dmd rejected M3NonScalableMultiplication
+PASS: dmd rejected M3NonScalableRightMultiplication
+PASS: dmd rejected M3ClassOMultiplication
+PASS: dmd rejected M3UnsafeIntFloatScalarMultiplication
+PASS: dmd rejected M3UnsafeLongDoubleScalarMultiplication
+PASS: dmd rejected M3UnsafeRightLongDoubleScalarMultiplication
+PASS: dmd rejected R0416RawIntegralScalarDivision
+PASS: dmd rejected R0416UnsafeIntFloatScalarDivision
+PASS: dmd rejected R0416UnsafeLongDoubleScalarDivision
+PASS: dmd rejected R0416ScalarOverQuantity
+PASS: dmd rejected R0416NonScalableScalarDivision
+PASS: dmd rejected ConversionUnsupportedUlongSource with boundary diagnostic
+PASS: dmd rejected ConversionUnsupportedFloatSource with boundary diagnostic
+PASS: dmd rejected ConversionUnsupportedRealSource with boundary diagnostic
+PASS: dmd rejected ConversionUnsupportedIntExactSource with boundary diagnostic
+PASS: dmd rejected ConversionUnsupportedDoubleRoundedSource with boundary diagnostic
+PASS: dmd rejected M3NonScalableExactDivision
+PASS: dmd rejected M3ClassOExactDivision
+PASS: dmd rejected M3ProductMissingRelation
+PASS: dmd rejected M3ProductConflictingRelations with boundary diagnostic
+PASS: dmd rejected M3ProductWrongResultDimension with boundary diagnostic
+PASS: dmd rejected M3QuantityProductMissingRelation
+PASS: dmd rejected M3QuantityProductClassO
+PASS: dmd rejected M3UnsafeIntFloatQuantityProduct
+PASS: dmd rejected M3UnsafeLongDoubleQuantityProduct
+PASS: dmd rejected M3QuantityProductCanonicalRescale
+PASS: dmd rejected M3FloatingQuantityProductCanonicalRescale with boundary diagnostic
+PASS: dmd rejected R0417FloatingQuantityProductCanonicalRescale with boundary diagnostic
+PASS: dmd rejected R0417RealQuantityProductCanonicalRescale
+PASS: dmd rejected M3ExternalProductMissingRelation
+PASS: dmd rejected M3ExternalProductWrongResultDimension with boundary diagnostic
+PASS: dmd rejected M3ExternalProductClassO
+PASS: dmd rejected M3ExternalProductCanonicalRescale
+PASS: dmd rejected M3CheckedMulMissingRelation
+PASS: dmd rejected M3CheckedMulMixed64ClassOM
+PASS: dmd rejected M3ExternalCheckedMulMissingRelation
+PASS: dmd rejected M3QuotientMissingRelation
+PASS: dmd rejected M3QuotientConflictingRelations with boundary diagnostic
+PASS: dmd rejected M3QuotientWrongResultDimension with boundary diagnostic
+PASS: dmd rejected M3QuantityQuotientMissingRelation
+PASS: dmd rejected M3QuantityQuotientClassO
+PASS: dmd rejected M3QuantityRawIntegralQuotient
+PASS: dmd rejected M3UnsafeIntFloatQuantityQuotient
+PASS: dmd rejected M3UnsafeLongDoubleQuantityQuotient
+PASS: dmd rejected M3FloatingQuantityQuotientCanonicalRescale with boundary diagnostic
+PASS: dmd rejected R0417FloatingQuantityQuotientCanonicalRescale with boundary diagnostic
+PASS: dmd rejected R0417RealQuantityQuotientCanonicalRescale
+PASS: dmd rejected M3ExternalQuotientMissingRelation
+PASS: dmd rejected M3ExternalQuotientWrongResultDimension with boundary diagnostic
+PASS: dmd rejected M3ExternalQuotientNoFallback
+
+exit_code: 0

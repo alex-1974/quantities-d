@@ -1,0 +1,5 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["/home/alexander/.cache/quantities-controlled-20261208/dmd-2.113.0/unit-release"]
+13 modules passed unittests
+
+exit_code: 0

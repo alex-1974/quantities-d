@@ -1,0 +1,6 @@
+
+/evidence/ export-ignore
+/tools/test-compiler-matrix.py export-ignore
+
+# Controlled-comparison logs are repository evidence.
+/evidence/ export-ignore
