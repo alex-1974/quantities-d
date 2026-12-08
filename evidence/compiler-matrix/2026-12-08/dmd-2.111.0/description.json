@@ -1,0 +1,215 @@
+{
+	"rootPackage": "quantities-d",
+	"configuration": "library",
+	"buildType": "debug",
+	"compiler": "dmd",
+	"architecture": [
+		"x86_64"
+	],
+	"platform": [
+		"linux",
+		"posix"
+	],
+	"packages": [
+		{
+			"path": "/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/",
+			"name": "quantities-d",
+			"version": "~master",
+			"description": "Strong, zero-overhead quantities and units for D",
+			"homepage": "https://github.com/alex-1974/quantities-d",
+			"authors": [
+				"Alexander Bernardi"
+			],
+			"copyright": "Copyright © 2026 Alexander Bernardi",
+			"license": "MIT",
+			"dependencies": [],
+			"active": true,
+			"configuration": "library",
+			"targetType": "library",
+			"targetPath": "",
+			"targetName": "quantities-d",
+			"targetFileName": "libquantities-d.a",
+			"workingDirectory": "",
+			"mainSourceFile": "",
+			"dflags": [],
+			"lflags": [],
+			"libs": [],
+			"injectSourceFiles": [],
+			"copyFiles": [],
+			"extraDependencyFiles": [],
+			"versions": [],
+			"debugVersions": [],
+			"importPaths": [
+				"source/"
+			],
+			"cImportPaths": [],
+			"stringImportPaths": [],
+			"preGenerateCommands": [],
+			"postGenerateCommands": [],
+			"preBuildCommands": [],
+			"postBuildCommands": [],
+			"preRunCommands": [],
+			"postRunCommands": [],
+			"environments": {},
+			"buildEnvironments": {},
+			"runEnvironments": {},
+			"preGenerateEnvironments": {},
+			"postGenerateEnvironments": {},
+			"preBuildEnvironments": {},
+			"postBuildEnvironments": {},
+			"preRunEnvironments": {},
+			"postRunEnvironments": {},
+			"buildRequirements": [],
+			"options": [],
+			"files": [
+				{
+					"role": "source",
+					"path": "source/quantities/area.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/arithmetic.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/arithmetic_rep.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/arithmetic_traits.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/binary32_scale.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/binary64_scale.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/conversion.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/dimension.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/exact_conversion.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/floating_exact.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/length.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/package.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/quantity.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/ratio.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/real_scale.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/traits.d"
+				},
+				{
+					"role": "source",
+					"path": "source/quantities/unit.d"
+				}
+			]
+		}
+	],
+	"targets": [
+		{
+			"rootPackage": "quantities-d",
+			"packages": [
+				"quantities-d"
+			],
+			"rootConfiguration": "library",
+			"buildSettings": {
+				"targetType": 6,
+				"targetPath": "/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers",
+				"targetName": "quantities-d",
+				"workingDirectory": "",
+				"mainSourceFile": "",
+				"dflags": [],
+				"lflags": [],
+				"libs": [],
+				"linkerFiles": [],
+				"sourceFiles": [
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/area.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic_rep.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/arithmetic_traits.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/binary32_scale.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/binary64_scale.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/conversion.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/dimension.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/exact_conversion.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/floating_exact.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/length.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/package.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/quantity.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/ratio.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/real_scale.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/traits.d",
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/quantities/unit.d"
+				],
+				"injectSourceFiles": [],
+				"copyFiles": [],
+				"extraDependencyFiles": [],
+				"versions": [
+					"Have_quantities_d"
+				],
+				"debugVersions": [],
+				"versionFilters": [],
+				"debugVersionFilters": [],
+				"importPaths": [
+					"/home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers/source/"
+				],
+				"cImportPaths": [],
+				"stringImportPaths": [],
+				"importFiles": [],
+				"stringImportFiles": [],
+				"preGenerateCommands": [],
+				"postGenerateCommands": [],
+				"preBuildCommands": [],
+				"postBuildCommands": [],
+				"preRunCommands": [],
+				"postRunCommands": [],
+				"environments": {},
+				"buildEnvironments": {},
+				"runEnvironments": {},
+				"preGenerateEnvironments": {},
+				"postGenerateEnvironments": {},
+				"preBuildEnvironments": {},
+				"postBuildEnvironments": {},
+				"preRunEnvironments": {},
+				"postRunEnvironments": {},
+				"requirements": [],
+				"options": [
+					"debugMode",
+					"debugInfo",
+					"warningsAsErrors"
+				]
+			},
+			"cacheArtifactPath": "/home/alexander/.dub/cache/quantities-d/~master/build/library-debug-frvbrotxpxtWg5i8wRPK7Q/libquantities-d.a",
+			"dependencies": [],
+			"linkDependencies": []
+		}
+	]
+}

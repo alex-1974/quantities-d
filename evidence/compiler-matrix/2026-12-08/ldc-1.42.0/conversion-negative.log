@@ -1,0 +1,27 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["bash", "tests/conversion-as/negative.sh", "/home/alexander/.cache/quantities-controlled-20261208/ldc-1.42.0/compiler-bin/ldc2"]
+PASS rejected IntSource
+PASS rejected BoolSource
+PASS rejected StringSource
+PASS rejected RealTarget
+PASS rejected UlongTarget
+PASS rejected FloatingRounded
+PASS rejected InvalidMode
+PASS rejected OverrideSource
+PASS rejected OverrideExtraction
+PASS rejected DimensionMismatch
+PASS rejected InvalidSpec
+PASS rejected InvalidUnit
+PASS rejected ZeroScale
+PASS rejected FractionalScale
+PASS rejected InvalidDenominator
+PASS rejected CtfeFloatSource
+PASS rejected CtfeDoubleSource
+PASS rejected CtfeRealSource
+PASS rejected CtfeFloatingTarget
+PASS rejected CtfeFloatIdentity
+PASS rejected CtfeDoubleIdentity
+PASS rejected CtfeNonFinite
+PASS rejected CtfeExtraction
+
+exit_code: 0

@@ -1,0 +1,4 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["/home/alexander/.cache/quantities-controlled-20261208/dmd-2.113.0/compiler-bin/dmd", "-unittest", "-release", "-main", "-Isource", "source/quantities/area.d", "source/quantities/arithmetic.d", "source/quantities/arithmetic_rep.d", "source/quantities/arithmetic_traits.d", "source/quantities/binary32_scale.d", "source/quantities/binary64_scale.d", "source/quantities/conversion.d", "source/quantities/dimension.d", "source/quantities/exact_conversion.d", "source/quantities/floating_exact.d", "source/quantities/length.d", "source/quantities/package.d", "source/quantities/quantity.d", "source/quantities/ratio.d", "source/quantities/real_scale.d", "source/quantities/traits.d", "source/quantities/unit.d", "-of=/home/alexander/.cache/quantities-controlled-20261208/dmd-2.113.0/unit-release"]
+
+exit_code: 0

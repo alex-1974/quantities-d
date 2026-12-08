@@ -1,0 +1,74 @@
+cwd: /home/alexander/Dokumente/ChatGPT/quantities-controlled-compilers
+command: ["bash", "tests/negative/run.sh", "/home/alexander/.cache/quantities-controlled-20261208/ldc-1.41.0/compiler-bin/ldc2"]
+PASS: ldc2 rejected WrongDimension with boundary diagnostic
+PASS: ldc2 rejected BrokenSpecCase with boundary diagnostic
+PASS: ldc2 rejected BrokenUnitCase with boundary diagnostic
+PASS: ldc2 rejected NonCanonicalConstruction with boundary diagnostic
+PASS: ldc2 rejected NonCanonicalExtraction with boundary diagnostic
+PASS: ldc2 rejected CheckedWrongDimension with boundary diagnostic
+PASS: ldc2 rejected CheckedBrokenSpec with boundary diagnostic
+PASS: ldc2 rejected CheckedBrokenUnit with boundary diagnostic
+PASS: ldc2 rejected CheckedExtractionWrongDimension with boundary diagnostic
+PASS: ldc2 rejected M2NonCanonicalKilometreConstruction with boundary diagnostic
+PASS: ldc2 rejected M2NonCanonicalInternationalFootExtraction with boundary diagnostic
+PASS: ldc2 rejected M2WrongDimensionConstruction with boundary diagnostic
+PASS: ldc2 rejected M3NonAdditiveSameSpecAddition
+PASS: ldc2 rejected M3CrossSpecAddition
+PASS: ldc2 rejected M3ClassOAddition
+PASS: ldc2 rejected M3CheckedAddMixed64ClassOM
+PASS: ldc2 rejected M3CheckedAddInvalidSemantics
+PASS: ldc2 rejected M3CheckedSubMixed64ClassOM
+PASS: ldc2 rejected M3CheckedSubInvalidSemantics
+PASS: ldc2 rejected M3RawIntegralDivision
+PASS: ldc2 rejected M3NonScalableMultiplication
+PASS: ldc2 rejected M3NonScalableRightMultiplication
+PASS: ldc2 rejected M3ClassOMultiplication
+PASS: ldc2 rejected M3UnsafeIntFloatScalarMultiplication
+PASS: ldc2 rejected M3UnsafeLongDoubleScalarMultiplication
+PASS: ldc2 rejected M3UnsafeRightLongDoubleScalarMultiplication
+PASS: ldc2 rejected R0416RawIntegralScalarDivision
+PASS: ldc2 rejected R0416UnsafeIntFloatScalarDivision
+PASS: ldc2 rejected R0416UnsafeLongDoubleScalarDivision
+PASS: ldc2 rejected R0416ScalarOverQuantity
+PASS: ldc2 rejected R0416NonScalableScalarDivision
+PASS: ldc2 rejected ConversionUnsupportedUlongSource with boundary diagnostic
+PASS: ldc2 rejected ConversionUnsupportedFloatSource with boundary diagnostic
+PASS: ldc2 rejected ConversionUnsupportedRealSource with boundary diagnostic
+PASS: ldc2 rejected ConversionUnsupportedIntExactSource with boundary diagnostic
+PASS: ldc2 rejected ConversionUnsupportedDoubleRoundedSource with boundary diagnostic
+PASS: ldc2 rejected M3NonScalableExactDivision
+PASS: ldc2 rejected M3ClassOExactDivision
+PASS: ldc2 rejected M3ProductMissingRelation
+PASS: ldc2 rejected M3ProductConflictingRelations with boundary diagnostic
+PASS: ldc2 rejected M3ProductWrongResultDimension with boundary diagnostic
+PASS: ldc2 rejected M3QuantityProductMissingRelation
+PASS: ldc2 rejected M3QuantityProductClassO
+PASS: ldc2 rejected M3UnsafeIntFloatQuantityProduct
+PASS: ldc2 rejected M3UnsafeLongDoubleQuantityProduct
+PASS: ldc2 rejected M3QuantityProductCanonicalRescale
+PASS: ldc2 rejected M3FloatingQuantityProductCanonicalRescale with boundary diagnostic
+PASS: ldc2 rejected R0417FloatingQuantityProductCanonicalRescale with boundary diagnostic
+PASS: ldc2 rejected R0417RealQuantityProductCanonicalRescale
+PASS: ldc2 rejected M3ExternalProductMissingRelation
+PASS: ldc2 rejected M3ExternalProductWrongResultDimension with boundary diagnostic
+PASS: ldc2 rejected M3ExternalProductClassO
+PASS: ldc2 rejected M3ExternalProductCanonicalRescale
+PASS: ldc2 rejected M3CheckedMulMissingRelation
+PASS: ldc2 rejected M3CheckedMulMixed64ClassOM
+PASS: ldc2 rejected M3ExternalCheckedMulMissingRelation
+PASS: ldc2 rejected M3QuotientMissingRelation
+PASS: ldc2 rejected M3QuotientConflictingRelations with boundary diagnostic
+PASS: ldc2 rejected M3QuotientWrongResultDimension with boundary diagnostic
+PASS: ldc2 rejected M3QuantityQuotientMissingRelation
+PASS: ldc2 rejected M3QuantityQuotientClassO
+PASS: ldc2 rejected M3QuantityRawIntegralQuotient
+PASS: ldc2 rejected M3UnsafeIntFloatQuantityQuotient
+PASS: ldc2 rejected M3UnsafeLongDoubleQuantityQuotient
+PASS: ldc2 rejected M3FloatingQuantityQuotientCanonicalRescale with boundary diagnostic
+PASS: ldc2 rejected R0417FloatingQuantityQuotientCanonicalRescale with boundary diagnostic
+PASS: ldc2 rejected R0417RealQuantityQuotientCanonicalRescale
+PASS: ldc2 rejected M3ExternalQuotientMissingRelation
+PASS: ldc2 rejected M3ExternalQuotientWrongResultDimension with boundary diagnostic
+PASS: ldc2 rejected M3ExternalQuotientNoFallback
+
+exit_code: 0
